@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Credentials — never commit these
+deploy.ps1
+api/config.php
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
